@@ -19,12 +19,14 @@ Both are working demos on sample data. The code is private, but you can watch th
 
 ## More AI projects
 
+<p>
 <img src="assets/cards/auditcrew.webp" width="390" alt="AuditCrew: Catches wrong and duplicate invoices before they are paid. Built with LangGraph, Gemini.">
 <img src="assets/cards/insightcrew.webp" width="390" alt="InsightCrew: Ask a question about your data, get a report with checked numbers. Built with LangGraph, DuckDB.">
 <img src="assets/cards/pipelinecrew.webp" width="390" alt="PipelineCrew: Turns messy branch files into one clean database. Built with LangGraph, DuckDB.">
 <img src="assets/cards/storemcp.webp" width="390" alt="Store MCP Server: Lets an AI assistant answer questions from shop data. Built with Python, MCP, SQLite.">
 <img src="assets/cards/guardrail.webp" width="390" alt="LLM Guardrail Firewall: Helps protect chatbots from attacks and hides personal data. Built with scikit-learn, FastAPI.">
 <img src="assets/cards/lankavoice.webp" width="390" alt="LankaVoice: Understands customer reviews in Sinhala, Singlish and English. Built with scikit-learn, FastAPI.">
+</p>
 
 These use made-up data. The code isn't public yet, but I'm happy to show you any of them.
 
